@@ -1,4 +1,5 @@
 # Programming-in-C-2026-30
+student name :- Hardik Gupta 
 Institute: Symbiosis Institute of Technology, Nagpur
 Course Code: TEE7300 / 0705210101
 Academic Year: 2026-27 | Semester: I
